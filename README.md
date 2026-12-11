@@ -1,12 +1,12 @@
 <div align="center">
   <img src="assets/logo.png" alt="AutoAccept Lite Logo" width="84" height="84">
   <h1>AutoAccept Lite</h1>
-  <p><strong>A tiny Windows tray app that clicks Antigravity's approval buttons for you — no IDE, no extension, with a safety filter and a dead man's switch.</strong></p>
+  <p><strong>A Windows tray tool built to handle Antigravity approval prompts.</strong></p>
 
   <p>
     <strong>Language:</strong> <a href="README.md"><strong>EN</strong></a> | <a href="README.tr.md"><strong>TR</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/Hfatih/AutoAcceptLite/releases/latest">Download Release</a> ·
+    <a href="https://github.com/hfatih/AutoAcceptLite/releases">Past Releases</a> ·
     <a href="#%EF%B8%8F-configuration">Configuration</a> ·
     <a href="#%EF%B8%8F-how-it-works">How It Works</a>
   </p>
@@ -29,6 +29,21 @@
     <a href="https://github.com/hfatih/AutoAcceptLite/commits"><img src="https://img.shields.io/github/last-commit/hfatih/AutoAcceptLite?style=flat-square&label=last%20commit&color=bca4dd" alt="Last commit"></a>
   </p>
 </div>
+
+---
+
+> [!IMPORTANT]
+> **Active development has ended.** Google Antigravity now offers a built-in **Turbo** mode, which lets the agent run terminal commands without the usual approval prompts. With that option available in Antigravity itself, we're retiring AutoAccept Lite. No further releases, fixes, or compatibility updates are planned.
+
+## Project history
+
+AutoAccept Lite started as a small Windows tray tool to keep long Antigravity sessions moving when an approval prompt appeared while you were away. It grew to include a live log, pause and resume controls, and Turkish and English installers. The source code, documentation, and published packages remain available for reference. [Past releases](https://github.com/hfatih/AutoAcceptLite/releases)
+
+## Moving to Antigravity's built-in controls
+
+If you have AutoAccept Lite installed, exit it from the Windows notification area and uninstall it from **Settings → Apps → Installed apps**. You can then review Antigravity's built-in permission settings. Turbo runs terminal commands outside the terminal sandbox by default, so review the preset and your project's permission rules before switching. [Google Antigravity permission settings](https://antigravity.google/docs/permissions/#permission-presets)
+
+Thanks to everyone who tried AutoAccept Lite, shared feedback, or reported a bug.
 
 ---
 
@@ -115,6 +130,8 @@ flowchart LR
 ---
 
 ## 📥 Download and Installation
+
+*These instructions apply to previously published versions.*
 
 1. Download `AutoAcceptLite-Kurulum-<version>.exe` from the [Latest Release](https://github.com/Hfatih/AutoAcceptLite/releases/latest).
 2. Run the installer. It installs for the current Windows user only and needs no administrator permission. Node.js is bundled.

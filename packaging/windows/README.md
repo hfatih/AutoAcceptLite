@@ -1,5 +1,8 @@
 # Windows package build
 
+> [!NOTE]
+> Active development has ended. These instructions document how the published Windows packages were built. [Project status and migration notes](../../README.md)
+
 The setup compiles a small .NET Framework tray host and bundles Node.js with the app.
 
 1. Place the official x64 Node.js runtime files in `packaging/windows/payload/runtime/`. At minimum this folder needs `node.exe` and `LICENSE.node.txt` (including the Node.js license and third-party notices).

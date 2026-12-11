@@ -1,12 +1,12 @@
 <div align="center">
   <img src="assets/logo.png" alt="AutoAccept Lite Logosu" width="84" height="84">
   <h1>AutoAccept Lite</h1>
-  <p><strong>Antigravity'nin onay düğmelerine sizin yerinize basan küçük bir Windows tepsi uygulaması — IDE ve eklenti gerektirmez; güvenlik filtresi ve ölü adam anahtarı içerir.</strong></p>
+  <p><strong>Antigravity’de onay istemlerini otomatik yanıtlamak için geliştirilmiş bir Windows tepsi aracı.</strong></p>
 
   <p>
     <strong>Dil:</strong> <a href="README.md"><strong>EN</strong></a> | <a href="README.tr.md"><strong>TR</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/Hfatih/AutoAcceptLite/releases/latest">Sürümü İndir</a> ·
+    <a href="https://github.com/hfatih/AutoAcceptLite/releases">Geçmiş Sürümler</a> ·
     <a href="#%EF%B8%8F-ayarlar">Ayarlar</a> ·
     <a href="#%EF%B8%8F-nasıl-çalışır">Nasıl Çalışır</a>
   </p>
@@ -29,6 +29,21 @@
     <a href="https://github.com/hfatih/AutoAcceptLite/commits"><img src="https://img.shields.io/github/last-commit/hfatih/AutoAcceptLite?style=flat-square&label=son%20commit&color=bca4dd" alt="Last commit"></a>
   </p>
 </div>
+
+---
+
+> [!IMPORTANT]
+> **AutoAccept Lite’ın aktif geliştirilmesi durdurulmuştur.** Google Antigravity’ye eklenen yerleşik **Turbo** modu, ajanın terminal komutlarını her seferinde onay istemeden çalıştırabiliyor. Bu özellik artık Antigravity’nin kendi içinde sunulduğu için AutoAccept Lite’ın geliştirilmesini sonlandırdık. Yeni sürüm, hata düzeltmesi veya uyumluluk güncellemesi planlanmıyor.
+
+## Projenin kısa hikâyesi
+
+AutoAccept Lite, siz bilgisayar başında değilken uzun Antigravity oturumlarının onay ekranında beklemesini önleyen küçük bir Windows tepsi aracı olarak başladı. Zamanla canlı günlük, duraklatma ve devam ettirme seçenekleri, Türkçe ve İngilizce kurulum paketleri eklendi. Kaynak kodu, belgeler ve yayımlanmış paketler başvuru için erişilebilir kalacak. [Geçmiş sürümler](https://github.com/hfatih/AutoAcceptLite/releases)
+
+## Antigravity’nin yerleşik ayarlarına geçiş
+
+AutoAccept Lite kuruluysa Windows bildirim alanından uygulamayı kapatıp **Ayarlar → Uygulamalar** bölümünden kaldırabilirsiniz. Ardından Antigravity’nin kendi izin ayarlarını inceleyebilirsiniz. Turbo, varsayılan olarak terminal komutlarını yalıtılmış ortamın dışında çalıştırır. Geçiş yapmadan önce modun kapsamını ve projenizin izin kurallarını gözden geçirin. [Google Antigravity izin ayarları](https://antigravity.google/docs/permissions/#permission-presets)
+
+AutoAccept Lite’ı deneyen, görüşlerini paylaşan ve hata bildiren herkese teşekkürler.
 
 ---
 
@@ -115,6 +130,8 @@ flowchart LR
 ---
 
 ## 📥 İndirme ve Kurulum
+
+*Bu adımlar daha önce yayımlanmış sürümler içindir.*
 
 1. [Son Sürüm](https://github.com/Hfatih/AutoAcceptLite/releases/latest) sayfasından `AutoAcceptLite-Kurulum-<sürüm>.exe` dosyasını indirin.
 2. Kurulumu çalıştırın. Yalnızca geçerli Windows kullanıcısına kurulur, yönetici izni istemez. Node.js pakete dahildir.
